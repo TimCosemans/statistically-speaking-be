@@ -4,6 +4,18 @@ title: Curriculum Vitae
 
 # Work Experience 
 
+**Head of Research | PXL University of Applied Sciences and Arts**
+
+*05/2026 – Present*
+
+- Lead the Smart ICT competence center and guide a team of around 8 researchers.
+- Translate strategic policy into concrete research projects and tangible results for the IT sector.
+- Build and strengthen collaborations with partners in Belgium and abroad.
+- Actively pursue funding for research projects and service assignments.
+- Oversee the center’s operations, including staffing and budget follow-up.
+- Coordinate the work of team members, coach them in their tasks, and monitor quality and progress.
+- Communicate the center’s results through scientific publications, professional magazines, and the press.
+
 **Teaching Assistant | Hasselt University**
 
 *02/2026 – Present*
@@ -13,7 +25,7 @@ title: Curriculum Vitae
 
 **Data Scientist & Engineer | Smartschool**
 
-*10/2023 – Present*
+*10/2023 – 05/2026*
 
 - Developing AI-driven solutions (predictive modeling and development of an LLM-based assistant using RAG).
 - Leading business intelligence initiatives and implementing scalable data infrastructure.
