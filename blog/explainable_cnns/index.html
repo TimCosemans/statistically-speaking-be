@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,6 +12,9 @@
 
 <title>Explainable convolutional neural networks for time series classification – Tim Cosemans</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -27,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 div.csl-bib-body { }
 div.csl-entry {
   clear: both;
-  margin-bottom: 0em;
 }
 .hanging-indent div.csl-entry {
   margin-left:2em;
@@ -55,15 +57,14 @@ div.csl-indent {
 <meta name="quarto:offset" content="../../">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-a4d8066ab99c821fadc425098389dfee.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-700d1ef6182035564a435ec05a0c5670.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -204,7 +205,7 @@ div.csl-indent {
 <p><img src="ml_papers.png" class="img-fluid figure-img"></p>
 <figcaption>Figure 1: Machine Learning ArXiv papers per year <span class="citation" data-cites="fournier">(<a href="#ref-fournier" role="doc-biblioref">Fournier-Viger 2019</a>)</span></figcaption>
 <div class="no-row-height column-margin column-container"><div id="ref-fournier" class="csl-entry" role="listitem">
-Fournier-Viger, Philippe. 2019. <span>‘Too Many Machine Learning Papers? | the Data Blog’</span>. <a href="https://data-mining.philippe-fournier-viger.com/too-many-machine-learning-papers/">https://data-mining.philippe-fournier-viger.com/too-many-machine-learning-papers/</a>.
+Fournier-Viger, Philippe. 2019. <em>Too Many Machine Learning Papers? | the Data Blog</em>. <a href="https://data-mining.philippe-fournier-viger.com/too-many-machine-learning-papers/">https://data-mining.philippe-fournier-viger.com/too-many-machine-learning-papers/</a>.
 </div></div></figure>
 </div>
 <p>While not all research is directly applicable to an industry context and techniques are not always mature enough to warrant implementation, impactful papers appear almost daily. It’s up to us, the data scientists, to track them down.</p>
@@ -228,9 +229,9 @@ Ismail Fawaz, Hassan, Germain Forestier, Jonathan Weber, Lhassane Idoumghar, and
 </div>
 <section id="the-residual-network" class="level2 page-columns page-full">
 <h2 class="anchored" data-anchor-id="the-residual-network">The Residual Network</h2>
-<p>The residual network (ResNet) is a special type of CNN that differs in its architecture (or sequence of layers; Figure 3). While we have done our research on the latter, the ResNet requires special attention as it contains some modifications. More specifically, a residual network <span class="citation" data-cites="he">Wang, Yan, and Oates (<a href="#ref-wang" role="doc-biblioref">2017</a>)</span> contains three blocks of each three convolutional layers (Figure 3). The first block contains three layers of 64 filters, the last two blocks contain 128 filters per layer. After each block of three convolutional layers, the input to that block (i.e., the raw data or the output of the previous block) is added to the output of the third layer, using a so-called ‘shortcut connection’. In addition, after each convolutional layer, batch normalisation is executed. In the last convolutional layer of each block, the input from the shortcut connection is also batch normalised independently before being added. Lastly, after each layer, each of the elements is subjected to a ReLU activation function before being passed on to the next layer.</p>
+<p>The residual network (ResNet) is a special type of CNN that differs in its architecture (or sequence of layers; Figure 3). While we have done our research on the latter, the ResNet requires special attention as it contains some modifications. More specifically, a residual network <span class="citation" data-cites="he">Wang et al. (<a href="#ref-wang" role="doc-biblioref">2017</a>)</span> contains three blocks of each three convolutional layers (Figure 3). The first block contains three layers of 64 filters, the last two blocks contain 128 filters per layer. After each block of three convolutional layers, the input to that block (i.e., the raw data or the output of the previous block) is added to the output of the third layer, using a so-called ‘shortcut connection’. In addition, after each convolutional layer, batch normalisation is executed. In the last convolutional layer of each block, the input from the shortcut connection is also batch normalised independently before being added. Lastly, after each layer, each of the elements is subjected to a ReLU activation function before being passed on to the next layer.</p>
 <div class="no-row-height column-margin column-container"><div id="ref-wang" class="csl-entry" role="listitem">
-Wang, Zhiguang, Weizhong Yan, and Tim Oates. 2017. <span>‘Time Series Classification from Scratch with Deep Neural Networks: A Strong Baseline’</span>. In <em>2017 International Joint Conference on Neural Networks (IJCNN)</em>, 1578–85. IEEE.
+Wang, Zhiguang, Weizhong Yan, and Tim Oates. 2017. <span>‘Time Series Classification from Scratch with Deep Neural Networks: A Strong Baseline’</span>. <em>2017 International Joint Conference on Neural Networks (IJCNN)</em>, 1578–85.
 </div></div><div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="architecture.png" class="img-fluid figure-img"></p>
