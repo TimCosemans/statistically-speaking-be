@@ -9,11 +9,9 @@ about:
         - icon: github
           text: Github
           url: https://github.com/TimCosemans
-        - text: "{{< fa envelope >}} Email"
-          url: mailto:tim@statisticallyspeaking.be
         - text: "{{< ai google-scholar >}} Google Scholar"
           url: https://scholar.google.be/citations?user=xLqijZwAAAAJ&hl=nl&oi=ao
-image: img/profile.jpeg
+image: img/profile.png
 comments: false
 ---
 
