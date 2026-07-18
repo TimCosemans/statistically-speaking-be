@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://timcosemans.be/index.html</loc>
-    <lastmod>2026-05-08T20:04:46.307Z</lastmod>
-  </url>
-  <url>
-    <loc>https://timcosemans.be/blog/panel_data_note/index.html</loc>
-    <lastmod>2026-05-08T20:04:46.307Z</lastmod>
+    <loc>https://timcosemans.be/cv/index.html</loc>
+    <lastmod>2026-07-18T16:59:40.674Z</lastmod>
   </url>
   <url>
     <loc>https://timcosemans.be/blog/ai_nuchterheid/index.html</loc>
-    <lastmod>2026-05-08T20:04:46.301Z</lastmod>
+    <lastmod>2026-07-18T16:59:40.668Z</lastmod>
   </url>
   <url>
-    <loc>https://timcosemans.be/cv/index.html</loc>
-    <lastmod>2026-05-08T20:04:46.307Z</lastmod>
-  </url>
-  <url>
-    <loc>https://timcosemans.be/disclaimer/index.html</loc>
-    <lastmod>2026-05-08T20:04:46.307Z</lastmod>
+    <loc>https://timcosemans.be/blog/panel_data_note/index.html</loc>
+    <lastmod>2026-07-18T16:59:40.674Z</lastmod>
   </url>
   <url>
     <loc>https://timcosemans.be/blog/struggles_data_marketeer/index.html</loc>
-    <lastmod>2026-05-08T20:04:46.307Z</lastmod>
+    <lastmod>2026-07-18T16:59:40.674Z</lastmod>
+  </url>
+  <url>
+    <loc>https://timcosemans.be/disclaimer/index.html</loc>
+    <lastmod>2026-07-18T16:59:40.674Z</lastmod>
   </url>
   <url>
     <loc>https://timcosemans.be/blog/index.html</loc>
-    <lastmod>2026-05-08T20:04:46.305Z</lastmod>
+    <lastmod>2026-07-18T16:59:40.672Z</lastmod>
   </url>
   <url>
     <loc>https://timcosemans.be/blog/explainable_cnns/index.html</loc>
-    <lastmod>2026-05-08T20:04:46.303Z</lastmod>
+    <lastmod>2026-07-18T16:59:40.670Z</lastmod>
+  </url>
+  <url>
+    <loc>https://timcosemans.be/index.html</loc>
+    <lastmod>2026-07-18T16:59:40.674Z</lastmod>
   </url>
 </urlset>
