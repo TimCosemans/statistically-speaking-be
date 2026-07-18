@@ -8,7 +8,7 @@ title: Curriculum Vitae
 
 *05/2026 – Present*
 
-- Lead the Smart ICT competence center and guide a team of around 8 researchers.
+- Lead the Smart ICT competence center and guide a team of around 9 researchers.
 - Translate strategic policy into concrete research projects and tangible results for the IT sector.
 - Build and strengthen collaborations with partners in Belgium and abroad.
 - Actively pursue funding for research projects and service assignments.
@@ -16,9 +16,16 @@ title: Curriculum Vitae
 - Coordinate the work of team members, coach them in their tasks, and monitor quality and progress.
 - Communicate the center’s results through scientific publications, professional magazines, and the press.
 
+**Affiliate Researcher | Eindhoven University of Technology**
+
+*01/2022 – Present*
+
+- Conducting research at the intersection of marketing analytics, behavioral science, and AI.
+- Exploring predictive models to understand customer behavior and decision-making processes.
+
 **Teaching Assistant | Hasselt University**
 
-*02/2026 – Present*
+*02/2026 – 09/2026*
 
 - Organizing practical sessions for the course 'Explorative and Descriptive Data Analysis'
 - Grading assignments and exams
@@ -37,13 +44,6 @@ title: Curriculum Vitae
 
 - **Data Team Lead:** Organizing workshops, conducting AI maturity assessments, developing roadmaps and planning.
 - Aligning AI and data initiatives with the company's core values and mission.
-
-**Affiliate Researcher | Eindhoven University of Technology**
-
-*01/2022 – Present*
-
-- Conducting research at the intersection of marketing analytics, behavioral science, and AI.
-- Exploring predictive models to understand customer behavior and decision-making processes.
 
 **Data Science Consultant | Algorhythm**
 
@@ -79,8 +79,10 @@ title: Curriculum Vitae
 
 ## Teaching & Supervision
 
+- **Competence Center Management | PXL University of Applied Sciences and Arts (2026 – Present):** Supervise and mentor a research team of 9 applied researchers from grant proposal to industry valorization.
 - **Internship Supervisions | Hasselt University (2023):** Guided graduation projects in marketing strategy & value proposition management.
 - **Thesis Supervision | Thomas More University College (2023):** Bachelor thesis on causal machine learning.
+- **Research & Learning Lead | Algorhythm (2023):** Developed internal learning strategies and delivered workshops. 
 - **Thesis Supervision | Eindhoven University of Technology (2021):** Innovation management & marketing analytics projects.
 - **Courses Taught:** Explorative and Descriptive Data Analysis (2026), Multivariate Statistics (2021), Statistics for Business Administration (2019), Mathematics for Business Administration (2016-2019).
 
@@ -139,9 +141,9 @@ title: Curriculum Vitae
 # Research
 
 ## Papers
-- **Believe It Before You See It**: The Role of Trust in AI Adoption | Work in progress
-- **Student Dynamics:** A Fair Early Warning System to Detect Dropout | Work in progress
-- **Loosening the Ties that Bind:** Churn and Discontinuance in Multiproduct Settings | Work in progress
+- **Overreliance**: The Hidden Cost of AI Adoption in Education | Work in progress
+- **Student Churn:** Using Student Dynamics to Develop an EWS | Work in progress
+- **Loosening the Ties that Bind:** Churn and Discontinuance in Multiproduct Settings | Under Review
 - **Exploratory Graph Analysis for Factor Retention:** Simulation Results for Continuous and Binary Data | [Educational & Psychological Measurement](https://journals.sagepub.com/doi/full/10.1177/00131644211059089)
 
 ## Projects

@@ -19,8 +19,8 @@ comments: false
 
 ## Bio
 
-I love uncovering the stories hidden in data. By combining analytical techniques with behavioral data, I aim to understand why people make the choices they do and how those patterns shape the world around us.
+I love uncovering the stories hidden in data. Yet my experience has taught me that even the most complicated algorithms are only useful when they are trusted, understood, and used effectively. Therefore consider me a 'translator', connecting humans to IT.  
 
-Whether it’s predicting student drop-out, optimizing marketing strategies, or exploring decision-making in organizations, I enjoy bridging the gap between numbers and real-life behavior. For me, data isn’t just about models and algorithms—it’s a way to gain deeper insights into human nature.
+Currently, as the Head of Research at PXL University of Applied Sciences and Arts, I coordinate the Smart ICT competence center. My team and I focus on translating state-of-the-art IT research into practical, accessible, and compliant solutions for the local IT sector. Before transitioning into applied academic leadership, I spent several years developing data infrastructure, predictive models, and LLM-based assistants. 
 
-Beyond my technical work, I’m passionate about sharing knowledge, whether through teaching, mentoring, or collaborating with stakeholders to make AI and data science more accessible and ethical. At the end of the day, my goal is to use data not just for predictions, but to better understand and improve the way we interact, learn, and grow.
+Alongside my Master's degrees from UGent and UHasselt, I am finalizing a PhD in Marketing Analytics at Eindhoven University of Technology (TU/e). My current research explores novel explainable and fair machine learning algorithms for behavioural analytics. Ultimately, my goal is to bridge the gap between rigorous statistical theory and production-ready engineering, always keeping the human end-user in focus.
