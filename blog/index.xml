@@ -9,7 +9,7 @@
 <link>https://timcosemans.be/blog/</link>
 <atom:link href="https://timcosemans.be/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Tim is a data scientist working at the intersection of AI, business and education.</description>
-<generator>quarto-1.9.38</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Sun, 24 Aug 2025 00:00:00 GMT</lastBuildDate>
 <item>
   <title>AI-nuchterheid</title>
@@ -45,7 +45,7 @@
   <category>data science</category>
   <guid>https://timcosemans.be/blog/ai_nuchterheid/</guid>
   <pubDate>Sun, 24 Aug 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://timcosemans.be/blog/ai_nuchterheid/header.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://timcosemans.be/blog/ai_nuchterheid/header.jpg" medium="image" type="image/jpeg" height="78" width="144"/>
 </item>
 <item>
   <title>A note on panel data methods</title>
@@ -132,7 +132,7 @@ Wooldridge, Jeffrey. 2016. <em>Introductory Econometrics</em>. Cengage AU.
   <category>econometrics</category>
   <guid>https://timcosemans.be/blog/panel_data_note/</guid>
   <pubDate>Sun, 06 Apr 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://timcosemans.be/blog/panel_data_note/header.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://timcosemans.be/blog/panel_data_note/header.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
 </item>
 <item>
   <title>The struggles of a data marketer</title>
@@ -285,7 +285,7 @@ Wang, Zhiguang, Weizhong Yan, and Tim Oates. 2017. <span>‘Time Series Classifi
   <category>neural networks</category>
   <guid>https://timcosemans.be/blog/explainable_cnns/</guid>
   <pubDate>Tue, 07 Jun 2022 00:00:00 GMT</pubDate>
-  <media:content url="https://timcosemans.be/blog/explainable_cnns/header.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://timcosemans.be/blog/explainable_cnns/header.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 </channel>
 </rss>
