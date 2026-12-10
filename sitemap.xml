@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://timcosemans.be/index.html</loc>
-    <lastmod>2026-12-10T19:53:11.917Z</lastmod>
-  </url>
-  <url>
-    <loc>https://timcosemans.be/disclaimer/index.html</loc>
-    <lastmod>2026-12-10T19:53:11.881Z</lastmod>
-  </url>
-  <url>
-    <loc>https://timcosemans.be/blog/panel_data_note/index.html</loc>
-    <lastmod>2026-12-10T19:53:11.881Z</lastmod>
-  </url>
-  <url>
-    <loc>https://timcosemans.be/blog/ai_nuchterheid/index.html</loc>
-    <lastmod>2026-12-10T19:53:11.876Z</lastmod>
-  </url>
-  <url>
-    <loc>https://timcosemans.be/blog/struggles_data_marketeer/index.html</loc>
-    <lastmod>2026-12-10T19:53:11.881Z</lastmod>
-  </url>
-  <url>
-    <loc>https://timcosemans.be/blog/explainable_cnns/index.html</loc>
-    <lastmod>2026-12-10T19:53:11.877Z</lastmod>
+    <loc>https://timcosemans.be/cv/index.html</loc>
+    <lastmod>2026-12-10T20:01:44.788Z</lastmod>
   </url>
   <url>
     <loc>https://timcosemans.be/blog/index.html</loc>
-    <lastmod>2026-12-10T19:53:11.879Z</lastmod>
+    <lastmod>2026-12-10T20:01:44.786Z</lastmod>
   </url>
   <url>
-    <loc>https://timcosemans.be/cv/index.html</loc>
-    <lastmod>2026-12-10T19:53:11.881Z</lastmod>
+    <loc>https://timcosemans.be/blog/struggles_data_marketeer/index.html</loc>
+    <lastmod>2026-12-10T20:01:44.788Z</lastmod>
+  </url>
+  <url>
+    <loc>https://timcosemans.be/disclaimer/index.html</loc>
+    <lastmod>2026-12-10T20:01:44.788Z</lastmod>
+  </url>
+  <url>
+    <loc>https://timcosemans.be/index.html</loc>
+    <lastmod>2026-12-10T20:01:44.816Z</lastmod>
+  </url>
+  <url>
+    <loc>https://timcosemans.be/blog/panel_data_note/index.html</loc>
+    <lastmod>2026-12-10T20:01:44.788Z</lastmod>
+  </url>
+  <url>
+    <loc>https://timcosemans.be/blog/explainable_cnns/index.html</loc>
+    <lastmod>2026-12-10T20:01:44.784Z</lastmod>
+  </url>
+  <url>
+    <loc>https://timcosemans.be/blog/ai_nuchterheid/index.html</loc>
+    <lastmod>2026-12-10T20:01:44.783Z</lastmod>
   </url>
 </urlset>
