@@ -8,7 +8,7 @@ title: Curriculum Vitae
 
 *05/2026 – Present*
 
-- Lead the Smart ICT competence center and guide a team of around 9 researchers.
+- Lead the Smart ICT competence center and guide a team of around 8 researchers.
 - Translate strategic policy into concrete research projects and tangible results for the IT sector.
 - Build and strengthen collaborations with partners in Belgium and abroad.
 - Actively pursue funding for research projects and service assignments.
@@ -16,7 +16,7 @@ title: Curriculum Vitae
 - Coordinate the work of team members, coach them in their tasks, and monitor quality and progress.
 - Communicate the center’s results through scientific publications, professional magazines, and the press.
 
-**Affiliate Researcher | Eindhoven University of Technology**
+**Affiliated Researcher | Eindhoven University of Technology**
 
 *01/2022 – Present*
 
@@ -141,7 +141,7 @@ title: Curriculum Vitae
 # Research
 
 ## Papers
-- **Overreliance**: The Hidden Cost of AI Adoption in Education | Work in progress
+- **From Predictive Accuracy to Societal Profit Lift**: An Agent-Based Analysis of Early Warning Systems Adoption in Education | Work in progress
 - **Student Churn:** Using Student Dynamics to Develop an EWS | Work in progress
 - **Loosening the Ties that Bind:** Churn and Discontinuance in Multiproduct Settings | Under Review
 - **Exploratory Graph Analysis for Factor Retention:** Simulation Results for Continuous and Binary Data | [Educational & Psychological Measurement](https://journals.sagepub.com/doi/full/10.1177/00131644211059089)
