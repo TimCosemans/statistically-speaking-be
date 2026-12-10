@@ -19,7 +19,6 @@ comments: false
 
 I love uncovering the stories hidden in data. Yet my experience has taught me that even the most complicated algorithms are only useful when they are trusted, understood, and used effectively. My work focuses on closing that gap by flipping the default script from machine-first Human-in-the-Loop to AI-in-the-Loop (AI²L): keeping human professionals in the primary decision loop, and designing transparent AI systems that enter selectively—only where they genuinely sharpen human judgment rather than triggering alert fatigue, blind overreliance, or skill erosion.
 
-
 Currently, I serve as Head of Research for the Smart ICT competence center at PXL University of Applied Sciences and Arts, leading an applied research team that turns emerging AI research into practical, compliant solutions with industry and public-sector partners. Trained in Statistical Data Analysis (MSc, Ghent University) and Business Engineering (MSc, Hasselt University), and drawing on prior experience building production ML systems, data infrastructure, and LLM assistants in EdTech and consulting, I aim to bridge rigorous statistical and behavioral theory with usable, real-world AI.
 
 I am finalizing my PhD at Eindhoven University of Technology (TU/e), where my dissertation (Data-Driven Relationship and Decision Management Under Real-World Constraints) brings together three pillars: longitudinal causal machine learning, AI-in-the-Loop interaction and participatory design. 
